@@ -1,16 +1,16 @@
 {
   "pack": {
     "pack_format": 1,
-    "description": "§fDark§f Mode for §9GT§gNH §22.9.0§f\nnow §ka§r §cReimagined §f§ka§r§f! by Kuliiuu"
+    "description": "§fDark GTNH Reimagined §7by Kuliiuu\n§bGTNR §f290.4 §7· GTNH 2.9.x"
   },
   "gtnh_resource_pack_updater": {
     "schema": 1,
-    "pack_name": "Dark GTNH Reimagined",
-    "pack_version": "290.3",
+    "pack_name": "Dark GTNH Reimagined (GTNR)",
+    "pack_version": "290.4",
     "pack_game_version": "2.9.X",
     "source": {
       "type": "github_releases",
-      "owner": "Kuliiuu",
+      "owner": "ikkkkkkkuuu",
       "repo": "Dark-GTNH-Reimagined"
     }
   },

@@ -6,7 +6,8 @@
   
 <div align="center">
  <p><strong>A dark themed GUI resource pack made for <a href="https://www.gtnewhorizons.com" target="_blank">GT:NH</a></strong></p>
- <p>Current supported version: <strong>2.9.0</strong></p>
+ <p>This fork of the original pack by Kuliiuu adds dark GT Never Reset terminal panels and NEI recipe buttons for GTNH 2.9.x.</p>
+ <p><a href="https://github.com/ikkkkkkkuuu/Dark-GTNH-Reimagined/releases/latest">Download the GTNR edition</a></p>
  <p><strong>Angelica is now needed for text recoloring in GUIs</strong></p>
 </div>
      
